@@ -1,0 +1,212 @@
+
+/* VARIBLES */
+:root{
+
+    --color-white: #fff;
+
+    --color-Stone-100: #f3e6d8ff;
+    --color-Stone-150: #e4ded8ff;
+    --color-Stone-600: #5f574eff;
+    --color-Stone-900: #302d2cff;
+    
+    --color-Brown-800: #854632ff;
+
+    --color-Rose-800: #7b284fff;
+    --color-Rose-50: #fff5faff;
+
+    --fuente-principal: 
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    background-color: var(--color-Stone-100);
+}
+
+h1, h2{
+    font-family: 'Young Serif', serif;
+}
+
+.subtitles{
+    color: var(--color-Brown-800);
+    font-weight: normal;
+    padding: 20px 0 20px 0;
+    font-size: 26px;
+}
+
+.contenedor{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card-food{
+    background-color: var(--color-white);
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.card-food .img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card-food .title{
+    margin-top: 20px;
+    font-weight: normal;
+}
+
+.card-food .description{
+    margin-top: 10px;
+    color: var(--color-Stone-600);
+}
+
+.card-preparation{
+    background-color: var(--color-Rose-50);
+    padding: 24px;
+    border-radius: 12px;
+    margin: 32px 0;
+}
+
+.card-preparation .title{
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--color-Rose-800);
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.card-preparation ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+.card-preparation li{
+    font-size: 16px;
+    color: var(--color-Stone-600);
+    margin-bottom: 8px;
+    padding-left: 24px;
+    position: relative;
+}
+
+.card-preparation li::before{
+    content: "•";
+    color: var(--color-Rose-800);
+    font-weight: bold;
+    position: absolute;
+    left: 8px;
+}
+
+.card-preparation-time li:last-child{
+    margin-bottom: 0;
+}
+
+.preparation-time strong {
+    font-weight: 600;
+    color: var(--color-Stone-600);
+}
+
+/* INGREDIENTES */
+
+.contenedor-ingredients{
+    margin-bottom: 30px;
+}
+
+.contenedor-ingredients ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+.contenedor-ingredients li{
+    font-size: 16px;
+    color: var(--color-Stone-600);
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 30px;
+}
+
+.contenedor-ingredients li::before{
+    content: "•";
+    color: var(--color-Brown-800);
+    font-weight: bold;
+    position: absolute;
+    left: 8px;
+}
+
+
+/* INSTRUCCIONES */
+
+.instructions{
+    margin: 32px 0;
+}
+
+.instructions ol{
+    padding-left: 20px;
+}
+
+.instructions li{
+    font-size: 16px;
+    color: var(--color-Stone-600);
+    line-height: 1.6;
+    margin-bottom: 16px;
+    padding-left: 16px;
+    position: relative;
+}
+
+.instructions li::marker{
+    color: var(--color-Brown-800);
+    font-weight: 700;
+}
+
+.instructions li:last-child{
+    margin-bottom: 0;
+}
+
+.instructions strong{
+    font-weight: 600;
+    color: var(--color-Stone-600);
+}
+
+/* TABLA NUTRICION */
+
+.nutrition{
+    margin: 32px 0;
+}
+
+.nutrition .description{
+    font-size: 16px;
+    color: var(--color-Stone-600);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.nutrition-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition-table tr{
+    border-bottom: 1px solid #ddd;
+}
+
+.nutrition-table td{
+    padding: 10px 0 10px 30px;
+    color: var(--color-Stone-600);
+}
+
+.nutrition-table td:nth-child(2){
+    font-weight: bold;
+    color: var(--color-Brown-800);
+    text-align: left;
+}
